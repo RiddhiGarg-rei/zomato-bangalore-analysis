@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated outputs (keep large/raw data out of Git)
+data/*
+!data/.gitkeep
+*.csv
+*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
