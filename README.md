@@ -1,118 +1,184 @@
-# Zomato Bangalore Data Analysis
+LINK FOR GOOGLE COLAB: https://colab.research.google.com/drive/1N7qawYWbWtSuptbPeR2EPwv1W0p8EBRA?usp=sharing
+## Author
 
-A Python data analysis project exploring restaurant information from Bangalore's Zomato dataset. The notebook covers data inspection, cleaning, exploratory data analysis (EDA), feature engineering, and categorical encoding.
+RIDDHI GARG
+26BCE2064
 
-## Project overview
 
-The notebook works with a dataset containing restaurant details such as ratings, votes, approximate cost for two people, location, restaurant type, cuisines, online-order availability, and table-booking availability.
+# Zomato Bangalore – Data Analysis
 
-The workflow includes:
+## About the Project
 
-1. Loading the dataset in Google Colab and inspecting its structure.
-2. Checking missing values, placeholder values, duplicates, and data types.
-3. Cleaning rating and cost columns so they can be analysed numerically.
-4. Exploring numerical and categorical variables with summary statistics and visualisations.
-5. Comparing restaurant costs across locations, restaurant types, cuisines, and service options.
-6. Creating a primary-cuisine feature and grouping less frequent categories.
-7. Applying one-hot encoding to selected categorical columns.
-8. Exporting cleaned, feature-engineered, and encoded CSV files.
+This project focuses on exploring and analysing the Zomato restaurant dataset for Bangalore using Python. The aim is to understand restaurant trends, ratings, pricing, cuisines, and other factors that shape the restaurant landscape.
 
-> **Project scope:** This notebook currently performs data analysis and preprocessing. It does not train or evaluate a machine-learning model, so it does not yet make restaurant-cost predictions.
+The project involves data cleaning, exploratory data analysis (EDA), data visualisation, and feature engineering to prepare the dataset for further analysis and potential machine learning applications.
 
-## Repository structure
+## Objectives
+
+- Clean and preprocess the raw restaurant dataset.
+- Handle missing values, duplicates, and inconsistent data.
+- Analyse restaurant ratings, costs, cuisines, and locations.
+- Explore the relationship between online ordering, table booking, and restaurant ratings.
+- Identify patterns and trends through data visualisation.
+- Prepare the dataset for further analytical and machine learning applications.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+- Jupyter Notebook
+
+## Project Structure
 
 ```text
 zomato-bangalore-analysis/
+│
 ├── Zomato_Bangalore_Data_Analysis.ipynb
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+│
 └── data/
     └── .gitkeep
 ```
 
-The raw dataset and generated CSV files are not included in this repository. Add the dataset locally or obtain it from the source where you originally downloaded it, making sure you have permission to redistribute it.
+## Project Workflow
 
-## Tools and libraries
+### 1. Data Collection and Loading
 
-- Python
-- Google Colab / Jupyter Notebook
-- Pandas
-- Matplotlib
-- Seaborn
+- Loaded the Zomato Bangalore dataset.
+- Extracted the dataset from the ZIP file.
+- Imported the data using Pandas.
 
-## Run the notebook
+### 2. Data Cleaning and Preprocessing
 
-### Option 1: Google Colab
+- Checked the dataset structure, data types, and missing values.
+- Removed duplicate records.
+- Cleaned inconsistent values and unnecessary characters.
+- Converted ratings and cost columns into appropriate numerical formats.
+- Removed columns that were not required for the analysis.
 
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Select **File → Upload notebook** and upload `Zomato_Bangalore_Data_Analysis.ipynb` from this repository.
-3. Make the dataset available in your Colab session or Google Drive.
-4. Update the dataset path in the notebook to match where you placed the CSV file.
-5. Run the cells from top to bottom.
+### 3. Exploratory Data Analysis (EDA)
 
-### Option 2: Run locally
+- Analysed restaurant distributions across different locations.
+- Explored popular restaurant types and cuisines.
+- Studied restaurant ratings and approximate costs for two people.
+- Compared restaurants based on online ordering and table booking availability.
+- Used statistical methods and visualisations to identify patterns and outliers.
+
+### 4. Feature Engineering
+
+- Extracted primary cuisines from the cuisine column.
+- Grouped less frequent categories.
+- Applied one-hot encoding to selected categorical features.
+- Prepared structured datasets for further analysis.
+
+### 5. Data Export
+
+- Exported the cleaned dataset.
+- Saved the feature-engineered dataset.
+- Exported the encoded dataset for potential future modelling.
+
+---
+
+## Data Visualisations
+
+The following visualisations highlight different aspects of the exploratory data analysis.
+
+### 1. Restaurant Ratings Distribution
+
+Analyses how restaurant ratings are distributed across the dataset.
+<img width="705" height="470" alt="image" src="https://github.com/user-attachments/assets/4afd0c83-5727-45b7-b507-5b332a10d4e1" />
+
+
+
+
+### 2. Restaurant Types
+
+Explores the distribution of different restaurant types and identifies the most common categories.
+
+<img width="1186" height="490" alt="image" src="https://github.com/user-attachments/assets/14ab6744-40eb-41f6-bd73-f3aae9376d11" />
+
+
+### 3. Cost Distribution
+
+Visualises the approximate cost for two people across restaurants.
+<img width="713" height="470" alt="image" src="https://github.com/user-attachments/assets/462ced74-ec9e-445a-86df-090d27b9dcac" />
+
+
+### 4. Restaurant Locations
+
+Explores the distribution of restaurants across different locations in Bangalore.
+<img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/bde6194d-fa4c-4c9a-b041-63ca84a4e13d" />
+
+<img width="1186" height="490" alt="image" src="https://github.com/user-attachments/assets/0245c095-91d8-4e6a-8fb9-af48376a94a5" />
+
+
+### 5. Correlation Heatmap
+
+Displays correlations between selected numerical features in the dataset.
+<img width="625" height="528" alt="image" src="https://github.com/user-attachments/assets/ac4b4991-3b20-40a3-87be-d6ef451426a3" />
+
+
+---
+
+## Key Areas of Analysis
+
+The project explores questions such as:
+
+- Which locations have a higher concentration of restaurants?
+- Which restaurant types and cuisines are more common?
+- How are restaurant ratings distributed?
+- How does the approximate cost for two people vary across restaurant types?
+- Is there a relationship between online ordering and restaurant ratings?
+- How does table booking availability vary across restaurants?
+
+## How to Run the Project
 
 1. Clone this repository:
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/zomato-bangalore-analysis.git
-   cd zomato-bangalore-analysis
-   ```
+```bash
+git clone https://github.com/YOUR-USERNAME/zomato-bangalore-analysis.git
+```
 
-2. Create and activate a virtual environment (recommended):
+2. Navigate to the project directory:
 
-   ```bash
-   python -m venv .venv
-   ```
+```bash
+cd zomato-bangalore-analysis
+```
 
-   Windows PowerShell:
+3. Install the required libraries:
 
-   ```powershell
-   .venv\Scripts\Activate.ps1
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-   macOS / Linux:
+4. Open the notebook:
 
-   ```bash
-   source .venv/bin/activate
-   ```
+```bash
+jupyter notebook
+```
 
-3. Install dependencies:
+5. Run the cells in `Zomato_Bangalore_Data_Analysis.ipynb`.
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Future Improvements
 
-4. Place the dataset CSV in the project folder (or `data/`) and update the `pd.read_csv(...)` path in the notebook. The notebook currently contains Google Drive paths such as `/content/drive/MyDrive/zomato_data/zomato.csv`, which will not work unchanged on a local computer.
-5. Open the notebook in Jupyter and run the cells.
+- Build a machine learning model to predict restaurant ratings or approximate costs.
+- Perform deeper statistical analysis.
+- Explore more relationships between restaurant features.
+- Create an interactive dashboard to present the findings.
 
-## Outputs
+## What I Learned
 
-When the final export cell runs, the notebook creates:
+Through this project, I gained practical experience in data cleaning, exploratory data analysis, data visualisation, and feature engineering. I also learned how to identify patterns in real-world datasets and prepare data for further analytical and machine learning tasks.
 
-- `zomato_cleaned.csv` — cleaned dataset.
-- `zomato_feature_engineered.csv` — dataset with the additional primary-cuisine and grouped-category features.
-- `zomato_encoded.csv` — dataset with selected categorical columns one-hot encoded.
+## Author
 
-These files are generated by the notebook and are not committed by default.
+RIDDHI GARG
+26BCE2064
 
-## Notes and limitations
-
-- The notebook flags potential outliers using the IQR method and visualises them; it does not automatically remove them.
-- The primary cuisine is taken from the first cuisine listed in the source field. This is a simplifying assumption, not a verified indication of the restaurant's main cuisine.
-- One-hot encoding is applied to selected columns only. Additional categorical preprocessing would be needed before training many machine-learning models.
-- Missing target values and train/test splitting would need to be handled before building and evaluating a predictive model.
-- The notebook uses Google Colab-specific Drive mounting and download commands. Those cells need adjustment when running outside Colab.
-
-## Future improvements
-
-- Add a clearly documented dataset source and data dictionary.
-- Add more visualisations and concise findings from the EDA.
-- Review and document missing-value and outlier treatment.
-- Build a reproducible preprocessing pipeline.
-- Train and evaluate a model to estimate restaurant cost for two people, if prediction is a project goal.
-
-## License
-
-No license has been added yet. Add a license only after deciding how you want others to use and redistribute your work. Also check the dataset's original terms before sharing it.
+LINK FOR GOOGLE COLAB: https://colab.research.google.com/drive/1N7qawYWbWtSuptbPeR2EPwv1W0p8EBRA?usp=sharing
